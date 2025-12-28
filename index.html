@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<header>
+    <div class="panel">
+        <abbr title="Information"><button id="infoBtn">ℹ</button></abbr>
+        <abbr title="Settings"><button id="settingBtn">⚙</button></abbr>
+        <abbr title="Mode"><button id="themeBtn">🌙 / ☀️</button></abbr>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Info Modal -->
+    <div class="modal" id="infoModal">
+        <h2>Information</h2>
+        <p><b>About This App</b>
+            <br>
+            This is a simple and interactive Counter App designed to help you increment, decrement, and reset values
+            easily.
+            <br>
+            <b>Features included:</b>
+            <br>
+            ➕ Increase & ➖ decrease counter value
+            <br>
+            🌙 Light & Dark mode support
+            <br>
+            🎨 Custom background color settings
+            <br>
+            ⚙️ Clean and user-friendly interface
+            <br>
+            ✨ Smooth animations for better experience
+            <br>
+            This app is built using HTML, CSS, and JavaScript and focuses on simplicity, speed, and usability.</p>
+        <abbr title="close"><button class="close">Close</button></abbr>
+    </div>
+
+    <!-- Settings Modal -->
+    <div class="modal" id="settingModal">
+        <h2>Settings</h2>
+        <label>Choose Background Color</label>
+        <input type="color" id="bgColor">
+        <br>
+        <abbr title="close"><button class="close">Close</button></abbr>
+    </div>
+
+</header>
+
+<body>
+    <section>
+        <div class="left-button">
+            <abbr title="--"><button class="btn-1" id="l-btn"><i class="ri-subtract-line"></i></button></abbr>
+        </div>
+        <div class="center">
+            <div class="display">0</div>
+            <abbr title="Reset"><button id="Reset-btn"><i class="ri-loop-right-line"></i></button></abbr>
+        </div>
+        <div class="right-button">
+            <abbr title="++"><button class="btn-2" id="r-btn"><i class="ri-add-large-line"></i></button></abbr>
+        </div>
+    </section>
+    <script src="./script.js"></script>
+</body>
+
+</html>
